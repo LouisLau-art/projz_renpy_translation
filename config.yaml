@@ -86,6 +86,18 @@ projz:
                         Now start translating:\n\
                         Input: {text}\n\
                         Output: "
+    doubao_seed:
+      # Doubao Seed Translation - 火山引擎专用翻译模型
+      # 文档: https://www.volcengine.com/docs/82379/1399779
+      api_key: '' # 也可以通过环境变量 ARK_API_KEY 设置
+      model: 'doubao-seed-translation-250915'
+      base_url: 'https://ark.cn-beijing.volces.com/api/v3/responses'
+      max_concurrent: 80 # 每秒最大并发数 (RPM 5000 / 60 ≈ 83)
+      # 源语言 (可选，留空则自动检测)
+      source_language: ''
+      # 目标语言 (必填)
+      target_language: 'Chinese'
+      # 支持的语言: zh, zh-Hant, en, ja, ko, de, fr, es, it, pt, ru, th, vi, ar, cs, da, fi, hr, hu, id, ms, nb, nl, pl, ro, sv, tr, uk
     realtime:
       host: '127.0.0.1'
       port: 8888
