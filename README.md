@@ -1,27 +1,58 @@
 <div align="center">
-  <h1>Projz - RenyPy Translation Toolkit</h1>
+  <h1>Projz - RenyPy Translation Toolkit (Louis Fork)</h1>
   <img src="imgs/projz_icon.ico" />
   <br />
 
-[![](https://img.shields.io/badge/projz_renpy_translation-0.4.5-brightgreen.svg)](https://github.com/abse4411/projz_renpy_translation)
-![Github Stars](https://img.shields.io/github/stars/abse4411/projz_renpy_translation)
-[![](https://img.shields.io/badge/license-GPLv3-blue)](https://github.com/abse4411/projz_renpy_translation/blob/devp/LICENSE)
+[![](https://img.shields.io/badge/projz_renpy_translation-0.4.5--louis-brightgreen.svg)](https://github.com/LouisLau-art/projz_renpy_translation)
+![Github Stars](https://img.shields.io/github/stars/LouisLau-art/projz_renpy_translation)
+[![](https://img.shields.io/badge/license-GPLv3-blue)](https://github.com/LouisLau-art/projz_renpy_translation/blob/main/LICENSE)
 ![](https://img.shields.io/badge/python-3.8-blue)
-![Github Release](https://img.shields.io/github/v/release/abse4411/projz_renpy_translation?color=brightgreen)
-[![Package](https://github.com/abse4411/projz_renpy_translation/actions/workflows/main.yml/badge.svg)](https://github.com/abse4411/projz_renpy_translation/actions/workflows/main.yml)
 
 [📘Document](#get-started) |
 [🛠Install](#1startup-optional) |
-[💡New insights](https://github.com/abse4411/projz_renpy_translation/issues) |
-[💖Sponsor](#sponsor)
+[💡New insights](https://github.com/LouisLau-art/projz_renpy_translation/issues)
 
 [简体中文（中文版点这）](README_zh.md) | English
 
 </div>
 
+---
+
+## ⚠️ Fork 说明 / Fork Notice
+
+**This is a personal fork of [abse4411/projz_renpy_translation](https://github.com/abse4411/projz_renpy_translation)**
+
+本项目是 [abse4411/projz_renpy_translation](https://github.com/abse4411/projz_renpy_translation) 的个人 Fork 版本，主要用于个人使用和维护。
+
+### 🔧 本 Fork 的主要修改 / Modifications in this Fork
+
+| 修改内容 | 描述 |
+|---------|------|
+| ✨ **Doubao-Seed-Translation Provider** | 新增火山引擎专用翻译模型支持，支持 80 并发/秒高性能翻译 |
+| 📦 **Python 3.8 兼容** | 保持与原项目相同的 Python 3.8 兼容性 |
+
+### 📜 许可证声明 / License Notice
+
+本项目遵循 [GPL-3.0 协议](LICENSE)，与原项目保持一致。根据 GPL-3.0 要求：
+- 所有修改已在此文档中标注
+- 源代码完整公开
+- 保持相同的开源协议
+
+This project is licensed under [GPL-3.0](LICENSE), same as the original project. Per GPL-3.0 requirements:
+- All modifications are documented here
+- Full source code is available
+- Same open-source license is maintained
+
+### 🙏 致谢 / Credits
+
+感谢原作者 [@abse4411](https://github.com/abse4411) 创建和维护 [projz_renpy_translation](https://github.com/abse4411/projz_renpy_translation) 项目。
+
+---
+
 > [!CAUTION]
 > - It is currently under development, and the stored data of this version is not compatible with that before V0.4.0. To use the old version, please go [here](https://github.com/abse4411/projz_renpy_translation/tree/9e257770e9b30011b1053da28634c41d958d0fc5).
 > - We DO NOT provide any RenPy game files, and the program is designed only for the convenience of developers to manage translations. The user shall be held responsible for all the consequences arising from using this program.
+
 
 # Index
 [](#use-openai-endpoint)
